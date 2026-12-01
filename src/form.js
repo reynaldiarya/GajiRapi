@@ -76,7 +76,7 @@ export function createPayrollForm(form, { onEdit, onLogoLoading, notify }) {
   };
   const exampleDetails = [
     ['Golongan', 'Golongan 3'],
-    ['Periode cut-off', `01–28 ${formatPeriod(month, year)}`],
+    ['Periode cut-off', `01-28 ${formatPeriod(month, year)}`],
   ];
   const example = buildSlip(exampleFields, incomeDefaults, deductionDefaults, exampleDetails);
 

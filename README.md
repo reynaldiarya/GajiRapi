@@ -16,19 +16,19 @@ GajiRapi calculates take-home pay from itemized earnings and deductions and lays
 
 ## Features
 
-- **Live Preview** — Review the payslip as you edit and enlarge it for a closer look.
-- **Flexible Payroll Breakdown** — Add employee details, earnings, and deductions with subtotals in Indonesian Rupiah.
-- **Company Logo** — Upload a PNG, JPG, or SVG logo up to 1 MB.
-- **PDF Export** — Download the payslip with optional notes, approval details, and recipient details.
-- **Responsive Layout** — Fill out and preview the payslip on desktop and mobile.
+- **Live Preview** - Review the payslip as you edit and enlarge it for a closer look.
+- **Flexible Payroll Breakdown** - Add employee details, earnings, and deductions with subtotals in Indonesian Rupiah.
+- **Company Logo** - Upload a PNG, JPG, or SVG logo up to 1 MB.
+- **PDF Export** - Download the payslip with optional notes, approval details, and recipient details.
+- **Responsive Layout** - Fill out and preview the payslip on desktop and mobile.
 
 ## Tech Stack
 
-- **Language** — JavaScript ES modules with `BigInt` for whole-Rupiah calculations
-- **Styling** — Tailwind CSS 4 and custom CSS for the payslip preview
-- **Build Tool** — Vite 8
-- **PDF Generation** — PDFMake, loaded when a PDF is requested
-- **Testing** — Node.js built-in test runner
+- **Language** - JavaScript ES modules with `BigInt` for whole-Rupiah calculations
+- **Styling** - Tailwind CSS 4 and custom CSS for the payslip preview
+- **Build Tool** - Vite 8
+- **PDF Generation** - PDFMake, loaded when a PDF is requested
+- **Testing** - Node.js built-in test runner
 
 ## Installation
 
@@ -42,8 +42,8 @@ GajiRapi calculates take-home pay from itemized earnings and deductions and lays
 1. Clone the repository and open the project directory.
 
    ```sh
-   git clone https://github.com/reynaldiarya/Gaji-Rapi.git
-   cd Gaji-Rapi
+   git clone https://github.com/reynaldiarya/GajiRapi.git
+   cd GajiRapi
    ```
 
 2. Install the dependencies.
@@ -82,7 +82,7 @@ Select **Isi contoh** to load a fictional payslip and try the preview and downlo
 ## Project Structure
 
 ```text
-Gaji-Rapi/
+GajiRapi/
 ├── src/
 │   ├── main.js            # Application entry point and UI events
 │   ├── form.js            # Dynamic fields, logo upload, and validation

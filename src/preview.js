@@ -21,7 +21,7 @@ function previewHeader(slip) {
   company.append(identity);
 
   const period = node('div', 'paper-period');
-  period.append(node('p', '', slip.labels.month), node('strong', '', slip.period || '—'));
+  period.append(node('p', '', slip.labels.month), node('strong', '', slip.period || '-'));
   const header = node('header', 'paper-header');
   header.append(company, period);
   return header;

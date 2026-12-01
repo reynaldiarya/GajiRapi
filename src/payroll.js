@@ -62,7 +62,7 @@ function formatPaymentDate(raw) {
 
 function employeeDetails(fields) {
   return [
-    ['Nama karyawan', fields.employee || '—'],
+    ['Nama karyawan', fields.employee || '-'],
     ['ID karyawan', fields['employee-id']],
     ['Jabatan', fields.role],
     ['Departemen', fields.department],
