@@ -1,0 +1,230 @@
+.paper {
+  --document-muted: #4c5d73;
+  --document-line: #d4dce4;
+  --document-fill: #eff3f7;
+  --document-net: #e7f2e9;
+  min-height: 23.5rem;
+  padding: 1.125rem 1rem 1.5rem;
+  border: 1px solid #dce2e6;
+  background: #fff;
+  box-shadow: 0 4px 12px #25354713;
+  color: #243047;
+  font:
+    0.6875rem / 1.4 Roboto,
+    'Segoe UI',
+    system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.paper p {
+  color: inherit;
+  font: inherit;
+}
+.paper-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 39%);
+  align-items: start;
+  gap: 1em;
+  min-height: 3.65em;
+  margin-bottom: 1.35em;
+}
+.paper-company {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+}
+.paper-logo {
+  flex: 0 0 auto;
+  width: 34%;
+  height: 3.4em;
+  object-fit: contain;
+}
+.paper-logo + .paper-identity {
+  padding-left: 0.75em;
+  border-left: 1px solid var(--document-line);
+}
+.paper-identity strong {
+  display: block;
+  font-size: 1.07em;
+  line-height: 1.25;
+}
+.paper-identity p,
+.paper-period p {
+  color: var(--document-muted);
+}
+.paper-identity p {
+  margin-top: 0.17em;
+}
+.paper-period {
+  text-align: right;
+}
+.paper-period strong {
+  display: block;
+  margin-top: 0.08em;
+  font-size: 1.32em;
+  line-height: 1.2;
+}
+
+.paper-section-title {
+  margin-bottom: 0.48em;
+  font-size: 1.07em;
+  font-weight: 700;
+}
+.paper-details-section {
+  padding-bottom: 1.1em;
+  margin-bottom: 1.2em;
+  border-bottom: 1px solid var(--document-line);
+}
+.paper-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.05em;
+}
+.paper-facts {
+  display: grid;
+  align-content: start;
+  gap: 0.5em;
+  margin: 0;
+}
+.paper-facts > div {
+  display: grid;
+  grid-template-columns: minmax(0, 44%) minmax(0, 1fr);
+  gap: 0.3em;
+  align-items: baseline;
+}
+.paper-facts dt {
+  color: var(--document-muted);
+}
+.paper-facts dd {
+  display: grid;
+  grid-template-columns: 0.3em minmax(0, 1fr);
+  gap: 0.4em;
+  margin: 0;
+  font-weight: 650;
+}
+.paper-separator {
+  color: var(--document-muted);
+  font-weight: 400;
+}
+
+.paper-ledger {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border: 1px solid var(--document-line);
+}
+.paper-ledger col {
+  width: 28%;
+}
+.paper-ledger col:nth-child(even) {
+  width: 22%;
+}
+.paper-ledger th,
+.paper-ledger td {
+  padding: 0.42em 0.47em;
+  text-align: left;
+  vertical-align: top;
+}
+.paper-ledger thead,
+.paper-ledger tfoot {
+  background: var(--document-fill);
+}
+.paper-ledger thead {
+  border-bottom: 1px solid var(--document-line);
+}
+.paper-ledger tfoot {
+  border-top: 1px solid var(--document-line);
+  font-weight: 700;
+}
+.paper-ledger tr > :nth-child(3) {
+  border-left: 1px solid var(--document-line);
+}
+.paper-ledger tr > :nth-child(even) {
+  text-align: right;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.paper-ledger tbody td:empty {
+  height: 1.75em;
+}
+
+.paper-net {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 32%);
+  margin-top: 0.95em;
+  border: 1px solid var(--document-line);
+}
+.paper-net-label {
+  padding: 0.63em 0.7em;
+}
+.paper-net-label strong {
+  font-size: 1.22em;
+}
+.paper-net-label p {
+  color: var(--document-muted);
+  font-size: 0.9em;
+  line-height: 1.35;
+}
+.paper-net-value {
+  display: grid;
+  align-content: center;
+  padding: 0.55em 0.5em;
+  border-left: 1px solid var(--document-line);
+  background: var(--document-net);
+  color: #234b37;
+  text-align: right;
+  font-size: 1.22em;
+  font-variant-numeric: tabular-nums;
+}
+
+.paper-closing {
+  margin-top: 1.8em;
+}
+.paper-closing-signed {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) repeat(2, minmax(0, 1fr));
+  gap: 1em;
+}
+.paper-notes p {
+  margin-top: 0.3em;
+  white-space: pre-wrap;
+  color: var(--document-muted);
+}
+.paper-signature p {
+  color: var(--document-muted);
+  font-size: 0.92em;
+}
+.paper-signature-identity {
+  margin-top: 2.5em;
+  padding-top: 0.42em;
+  border-top: 1px solid var(--document-line);
+}
+.paper-signature-identity strong {
+  display: block;
+}
+
+.paper-expanded {
+  aspect-ratio: 210 / 297;
+  padding: clamp(1rem, 4vw, 2rem);
+  font-size: clamp(0.75rem, 2vw, 0.925rem);
+}
+
+@media (max-width: 36rem) {
+  .paper {
+    padding: 0.875rem;
+  }
+  .paper-expanded {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 23rem) {
+  .paper-details {
+    gap: 0.65em;
+  }
+  .paper-ledger th,
+  .paper-ledger td {
+    padding-inline: 0.35em;
+  }
+}
